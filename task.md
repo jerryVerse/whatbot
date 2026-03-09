@@ -1,0 +1,31 @@
+# WhatBot 개발 작업 목록
+
+- [x] 프로젝트 초기화
+    - [x] Nuxt3 프로젝트 생성 (프리미엄 디자인 적용)
+    - [x] 필수 라이브러리 설치 (Prisma/Drizzle, LangChain, AI SDK 등)
+    - [x] 환경 변수 설정 (.env)
+- [ ] 데이터베이스 구축
+    - [ ] MariaDB 테이블 스키마 정의 (챗봇 설정, AI 모델, 메시지 로그 등)
+    - [ ] 기존 테이블 연동 (`staffmst`, `shopdept`, `usermst`, `ordmst`, `ordsub`)
+    - [ ] ChromaDB 연동 및 클라이언트 설정
+- [ ] 인증 및 사용자 관리
+    - [/] `staffmst` 기반 로그인 구현 (SHA-256 암호화 검증)
+    - [ ] 세션 관리 (JWT 또는 NuxtAuth)
+    - [ ] 권한 분리 (운영자 vs 최고 운영자)
+- [ ] AI 및 RAG 인프라
+    - [ ] AI API 통합 모듈 구현 (OpenAI, Claude, Gemini)
+    - [ ] LangChain 기반 Retriever 구현 (RAG vs Function Call 라우팅)
+    - [ ] Function Call 구현 (`fun_get_usrinfo`, `fun_get_ordinfo`)
+    - [ ] 부서별(deptno) RAG 임베딩 및 검색 로직 구현
+- [ ] 관리자(최고 운영자) 기능
+    - [ ] AI 모델 및 종류 설정 UI
+    - [ ] RAG 데이터 관리 (파일 업로드, 공통/부서별 데이터 생성)
+- [ ] 챗봇(운영자) 기능
+    - [ ] 챗봇 UI 구현 (모던 & 프리미엄 디자인, 멀티턴 지원)
+    - [ ] 대화 내역 DB 저장 및 불러오기 로직
+    - [ ] LangChain 기반 질문 의도 파악 및 응답 생성 (RAG/함수호출/일반대화)
+- [ ] 테스트 및 검증
+    - [ ] 로그인 및 권한 테스트
+    - [ ] RAG 데이터 임베딩 및 검색 정확도 테스트
+    - [ ] Function Call (회원/주문 조회) 테스트
+    - [ ] 멀티턴 대화 시나리오 검증

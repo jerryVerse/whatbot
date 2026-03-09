@@ -1,0 +1,17 @@
+{
+  "error": true,
+  "url": "http://localhost:3300/",
+  "statusCode": 500,
+  "statusMessage": "Server Error",
+  "message": "Only URLs with a scheme in: file, data, and node are supported by the default ESM loader. On Windows, absolute paths must be valid file:// URLs. Received protocol 'd:'",
+  "stack": [
+    "Only URLs with a scheme in: file, data, and node are supported by the default ESM loader. On Windows, absolute paths must be valid file:// URLs. Received protocol 'd:'",
+    "at throwIfUnsupportedURLScheme (node:internal/modules/esm/load:209:11)",
+    "at defaultLoad (node:internal/modules/esm/load:107:3)",
+    "at ModuleLoader.load (node:internal/modules/esm/loader:701:12)",
+    "at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:514:43)",
+    "at #createModuleJob (node:internal/modules/esm/loader:538:36)",
+    "at #getJobFromResolveResult (node:internal/modules/esm/loader:306:34)",
+    "at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:274:41)"
+  ]
+}

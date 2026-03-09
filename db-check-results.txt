@@ -1,0 +1,53 @@
+=== All tables in whatbot DB ===
+ - aimodel
+ - aimst
+ - chatbotcfg
+ - msgmst
+ - ragcategory
+
+=== ragcategory table ===
+Columns:
+  catno (int(11)) PRI auto_increment
+  catname (varchar(50))  
+  collection (varchar(100)) UNI 
+  description (varchar(255))  
+  doccnt (int(11))  
+  cdt (datetime)  
+  udt (datetime)  
+Data (1 rows):
+  {"catno":4,"catname":"시스템","collection":"rag_cat_mluotyin","description":"시스템 업무참조","doccnt":0,"cdt":"2026-02-20T09:28:51.000Z","udt":null}
+
+=== chatbotcfg table ===
+Data (1 rows):
+  {"BotNo":1,"Name":"WowBot","UseYN":"Y","CDT":"2026-01-30T08:46:27.000Z"}
+
+=== aimst table ===
+Data (3 rows):
+  {"aino":1,"ainame":"Gemini","tmpt":"1","topk":40,"topp":"1","apikey":"AIzaxxxxxx","cdt":"2026-01-29T15:00:00.000Z","udt":null}
+  {"aino":2,"ainame":"ChatGPT","tmpt":"1","topk":40,"topp":"1","apikey":"sk-xxxxxx","cdt":"2026-01-29T15:00:00.000Z","udt":null}
+  {"aino":3,"ainame":"Claude","tmpt":"1","topk":40,"topp":"1","apikey":"sk-ant-xxxxxx","cdt":"2026-02-08T15:00:00.000Z","udt":null}
+
+=== aimodel table ===
+Data (5 rows):
+  {"mdno":1,"aino":1,"mdname":"gemini-2.5-flash","useyn":"Y","tkcost":"2.500000","memo":"보급형","cdt":"2026-01-29T15:00:00.000Z","udt":"2026-01-29T15:00:00.000Z"}
+  {"mdno":2,"aino":1,"mdname":"gemini-3-flash-preview","useyn":"Y","tkcost":"3.000000","memo":"중급용","cdt":"2026-01-29T15:00:00.000Z","udt":null}
+  {"mdno":3,"aino":1,"mdname":"gemini-3-pro-preview","useyn":"Y","tkcost":"18.000000","memo":"고급형","cdt":"2026-01-29T15:00:00.000Z","udt":"2026-01-29T15:00:00.000Z"}
+  {"mdno":4,"aino":2,"mdname":"gpt-5-mini","useyn":"Y","tkcost":"2.000000","memo":"보급형","cdt":"2026-01-29T15:00:00.000Z","udt":null}
+  {"mdno":5,"aino":2,"mdname":"gpt-5.1","useyn":"Y","tkcost":"10.000000","memo":"중고급","cdt":"2026-01-29T15:00:00.000Z","udt":null}
+
+=== msgmst table ===
+Columns:
+  msgno (bigint(20))
+  mdno (int(11))
+  staffno (int(11))
+  msgbr (int(11))
+  msg (text)
+  roll (varchar(30))
+  cdt (date)
+Data (3 rows):
+  {"msgno":1,"mdno":1,"staffno":455,"msgbr":1,"msg":"안녕?","roll":"user","cdt":"2026-02-08T15:00:00.000Z"}
+  {"msgno":2,"mdno":1,"staffno":455,"msgbr":1,"msg":"안녕하세요! 무엇을 도와드릴까요?\n","roll":"assistant","cdt":"2026-02-08T15:00:00.000Z"}
+  {"msgno":3,"mdno":7,"staffno":455,"msgbr":2,"msg":"안녕?","roll":"user","cdt":"2026-02-08T15:00:00.000Z"}
+
+=== chathistory table ===
+NOT EXISTS: Table 'whatbot.chathistory' doesn't exist
